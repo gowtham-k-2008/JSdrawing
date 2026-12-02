@@ -1,6 +1,6 @@
 # JSdrawing
 Ex.No:07 JAVASCRIPT-BASED DRAWING APPLICATION
-Date:
+Date: 02/12/2026
 AIM
 To develop a JavaScript-based drawing application using HTML5 Canvas to draw shapes such as Line, Rectangle, and Circle.
 
@@ -19,5 +19,8 @@ Use arc() for a circle.
 Display the drawn shape on the canvas.
 PROGRAM
 OUTPUT
+<img width="1920" height="1080" alt="Screenshot (34)" src="https://github.com/user-attachments/assets/8e3cb439-3554-4150-98bd-61bc374ec163" />
+
+
 RESULT
 A JavaScript-based drawing application was successfully developed using HTML5 Canvas. The application enables users to draw Lines, Rectangles, and Circles interactively using mouse events.
